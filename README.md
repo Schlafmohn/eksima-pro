@@ -22,8 +22,6 @@ pip install -r requirements.txt
 Также необходимо:
 
 - Python 3.8 или новее
-- Google Chrome или Chromium
-- ChromeDriver (той же версии, что и браузер)
 
 ## 🚀 Использование
 
